@@ -67,11 +67,11 @@
 		<link href="https://id.loc.gov/authorities/names/n80039681.html" refines="#author" rel="schema:sameAs"/>
 		<meta property="role" refines="#author" scheme="marc:relators">aut</meta>
 		<meta property="role" refines="#author" scheme="marc:relators">dto</meta>
-		<dc:contributor id="artist">Félix Ziem</dc:contributor>
-		<meta property="file-as" refines="#artist">Ziem, Félix</meta>
-		<meta property="schema:alternateName" refines="#artist">Félix-Francois Georges Philibert Ziem</meta>
-		<link href="https://en.wikipedia.org/wiki/F%C3%A9lix_Ziem" refines="#artist" rel="schema:sameAs"/>
-		<link href="https://id.loc.gov/authorities/names/n81112410.html" refines="#artist" rel="schema:sameAs"/>
+		<dc:contributor id="artist">J. Allen St. John</dc:contributor>
+		<meta property="file-as" refines="#artist">St. John, J. Allen</meta>
+		<meta property="schema:alternateName" refines="#artist">James Allen St. John</meta>
+		<link href="https://en.wikipedia.org/wiki/J._Allen_St._John" refines="#artist" rel="schema:sameAs"/>
+		<link href="https://id.loc.gov/authorities/names/n86809359.html" refines="#artist" rel="schema:sameAs"/>
 		<meta property="role" refines="#artist" scheme="marc:relators">art</meta>
 		<dc:contributor id="transcriber-1">Judith Boss</dc:contributor>
 		<meta property="file-as" refines="#transcriber-1">Boss, Judith</meta>
